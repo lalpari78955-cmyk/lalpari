@@ -1,0 +1,64 @@
+{
+  "blogs": [
+    {
+      "id": 1,
+      "title": "The Future of Web Development",
+      "author": "Zohaib Anwar",
+      "body": "Web development is evolving rapidly with new frameworks and technologies emerging every year. From traditional server-rendered pages to modern single-page applications, the way we build web apps has changed drastically. Developers are now focusing more on user experience, performance optimization, and scalable architectures..."
+    },
+    {
+      "id": 2,
+      "title": "Understanding JavaScript Closures",
+      "author": "Hina Malik",
+      "body": "Closures are one of the most powerful features of JavaScript, yet they are often confusing for beginners. A closure is created when a function remembers the variables from its scope even after the function has finished executing. This allows developers to create private variables and build more modular, maintainable code..."
+    },
+    {
+      "id": 3,
+      "title": "A Guide to Writing Clean Code",
+      "author": "Ali Raza",
+      "body": "Writing clean code is essential for long-term project success. Clean code is readable, maintainable, and easy to extend. Some of the principles include meaningful naming, keeping functions small and focused, avoiding code duplication, and writing sufficient comments only where necessary. Following these principles helps teams collaborate effectively..."
+    },
+    {
+      "id": 4,
+      "title": "Mastering React Hooks",
+      "author": "Sara Khan",
+      "body": "React hooks changed the way developers write components. By using hooks like useState, useEffect, and useContext, developers can add state and lifecycle methods to functional components. This approach makes code cleaner, reusable, and easier to test, while avoiding the complexity of class-based components..."
+    },
+    {
+      "id": 5,
+      "title": "The Rise of TypeScript",
+      "author": "Bilal Ahmed",
+      "body": "TypeScript has become a popular choice for modern web development due to its static typing and better tooling support. It helps developers catch errors at compile time, making applications more reliable. Many large frameworks like Angular and even React projects are increasingly adopting TypeScript for scalability..."
+    },
+    {
+      "id": 6,
+      "title": "Building RESTful APIs with Node.js",
+      "author": "Ayesha Noor",
+      "body": "Node.js provides a lightweight and efficient environment for building RESTful APIs. With frameworks like Express, developers can quickly set up endpoints, handle requests, and interact with databases. REST APIs are a fundamental building block for connecting frontend and backend systems in scalable applications..."
+    },
+    {
+      "id": 7,
+      "title": "Introduction to Cloud Computing",
+      "author": "Hamza Tariq",
+      "body": "Cloud computing has revolutionized the way organizations manage infrastructure. Instead of maintaining expensive physical servers, businesses can now leverage cloud providers such as AWS, Azure, or Google Cloud for scalable storage, computing, and networking solutions. This flexibility has made cloud adoption almost universal..."
+    },
+    {
+      "id": 8,
+      "title": "Demystifying Microservices Architecture",
+      "author": "Fatima Javed",
+      "body": "Microservices architecture breaks down large applications into smaller, independent services that communicate over APIs. This approach allows teams to develop, deploy, and scale different services independently. While microservices bring many benefits, they also introduce challenges like service orchestration and monitoring..."
+    },
+    {
+      "id": 9,
+      "title": "The Importance of Cybersecurity",
+      "author": "Usman Ali",
+      "body": "In the digital age, cybersecurity has become a critical concern for individuals and organizations. From data breaches to ransomware attacks, the risks are constantly evolving. Implementing best practices such as strong authentication, data encryption, and regular security audits is essential for protecting sensitive information..."
+    },
+    {
+      "id": 10,
+      "title": "Getting Started with Machine Learning",
+      "author": "Nimra Shah",
+      "body": "Machine learning is no longer confined to research labs; it has become an integral part of real-world applications. From recommendation engines to fraud detection systems, ML is everywhere. Beginners can start with Python libraries such as scikit-learn and TensorFlow, experimenting with datasets to understand how algorithms learn from data..."
+    }
+  ]
+}
